@@ -1,0 +1,38 @@
+# ==========================================
+# 1. Binarios Compilados
+# ==========================================
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# Si compilas tu app con 'go build -o api-global', ignora ese archivo:
+api-global
+
+# ==========================================
+# 2. Archivos de Entorno y Secretos (¡CRÍTICO!)
+# ==========================================
+.env
+*.env.local
+*.env.*.local
+
+# ==========================================
+# 3. Archivos de Pruebas y Reportes de Go
+# ==========================================
+*.test
+*.out
+coverage.txt
+
+# ==========================================
+# 4. Directorio de dependencias locales
+# ==========================================
+vendor/
+
+# ==========================================
+# 5. Archivos del Sistema Operativo y Editores
+# ==========================================
+.DS_Store
+.vscode/
+.idea/
+*.swp
